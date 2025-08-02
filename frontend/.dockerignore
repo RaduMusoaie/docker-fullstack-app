@@ -1,0 +1,10 @@
+node_modules
+build
+
+# Ignore git files
+.git
+.gitignore
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
